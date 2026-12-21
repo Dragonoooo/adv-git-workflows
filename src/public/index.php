@@ -12,6 +12,7 @@ $members = [
     1 => new FamilyMember(1, 'Matthias Wagner'),
     2 => new FamilyMember(2, 'Florian Weiss'),
     3 => new FamilyMember(3, 'Franz Stimpfl'),
+    4 => new FamilyMember(4, 'Lisa'),
 ];
 
 if (!isset($_SESSION['manager']) || isset($_POST['reset'])) {
