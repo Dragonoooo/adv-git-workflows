@@ -1,0 +1,75 @@
+/* ist mit KI für die Verständlichkeit generiert */
+
+/* Schrift und Hintergrund der ganzen Seite */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #222222;
+    margin: 20px;
+}
+
+/* Der weisse Bereich mit dem Formular */
+main {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+}
+
+/* Jedes Formularfeld steht in einer eigenen Zeile */
+label {
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Eingabefelder und Dropdown */
+input, select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+/* Alle Buttons */
+button {
+    padding: 10px;
+    background-color: #245e77;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Der Button zum Zuruecksetzen */
+.secondary {
+    background-color: gray;
+    margin-top: 15px;
+}
+
+/* Einzelne Reservierungen in der Liste */
+article {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+}
+
+/* Abstand innerhalb einer Meldung */
+.notice {
+    padding: 10px;
+}
+
+/* Farben fuer Fehler und Erfolg */
+.error {
+    background-color: #ffdddd;
+}
+
+.success {
+    background-color: #ddffdd;
+}
+
+/* Kleiner Hinweis unter dem Formular */
+.hint {
+    font-size: 14px;
+    color: #555555;
+}

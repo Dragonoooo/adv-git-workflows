@@ -1,0 +1,30 @@
+{
+    "name": "lernen/family-car-booking",
+    "description": "Familienauto buchen mit PHP OOP und PHPUnit",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "HTLW3R\\WHP\\": "app/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.4"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HTLW3R\\WHP\\Tests\\": "tests/tests/"
+        }
+    },
+    "scripts": {
+        "test": "@php vendor/bin/phpunit tests",
+        "serve": "@php -S localhost:8080 -t public"
+    }
+}
