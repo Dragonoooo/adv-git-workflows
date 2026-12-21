@@ -50,7 +50,7 @@ if (isset($_POST['person'])) {
 </head>
 <body>
 <main>
-    <h1>Familienauto buchen</h1>
+    <h1>Unser Familienauto</h1>
     <p class="hint">Alle Uhrzeiten gelten fuer Europe/Vienna.</p>
     <?php if ($message !== ''): ?>
         <p class="notice <?= $isError ? 'error' : 'success' ?>"><?= $message ?></p>
